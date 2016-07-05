@@ -1,1 +1,3 @@
-- Will not be created with anti-cheat 
+- Will not be created with anti-cheat in mind, since the server can still cheat.
+- Wont complicate code to make it runnable on a dedicated server.
+- If the result of the action/code has to or probably has to be informed to other clients. Do it on server.
